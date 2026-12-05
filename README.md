@@ -7,7 +7,7 @@ Personal portfolio website untuk menampilkan profil, skill, project, dan kontak 
 - HTML
 - CSS
 - JavaScript
-- Bootstrap
+- jQuery
 - Font Awesome
 
 ## Sections
@@ -22,3 +22,7 @@ Personal portfolio website untuk menampilkan profil, skill, project, dan kontak 
 - WhatsApp
 - Email
 - GitHub
+
+## Credits & License
+
+Desain: [Dimension by HTML5 UP](https://html5up.net), lisensi CC BY 3.0. File `LICENSE` tidak mencakup template tersebut.
